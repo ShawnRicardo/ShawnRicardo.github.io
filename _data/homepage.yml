@@ -42,6 +42,19 @@ news:
 # Display order is explicit. An author matching site.name is highlighted.
 # Resource URLs and venues are retained from the previous homepage.
 publications:
+  - title: "Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation"
+    authors: [Lijun Guo, Haoyu Zhao, Xianda Guo, Chengwei Wu, Yetong Zeng, Chenglong Zhang, Qian Zhou, Zhongyu Li, Hua Zou]
+    venue: arXiv
+    year: "2026"
+    cover: /images/publications/flow2act.png
+    cover_alt: Overview of the Flow2Act pipeline
+    summary: "Learning to act through geometrically grounded motion anticipation."
+    links:
+      Paper: https://arxiv.org/abs/2611.39834
+      Project Page: https://shawnricardo.github.io/Flow2Act.github.io/
+      Code: https://github.com/ShawnRicardo/Flow2Act
+      Model (HF): https://huggingface.co/ShawnRicardo/Flow2Act-HF
+
   - title: "ArticuTable: Generating Instance-Level Interactive Rigid-Articulated 3D Tabletop Scenes from a Single Image"
     authors: [Kai Lv, Yibo Yin, Lijun Guo, Heng Fan, Kaihao Zhang, Xingping Dong]
     venue: arXiv
